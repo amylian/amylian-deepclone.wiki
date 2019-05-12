@@ -1,0 +1,1 @@
+Copyright 2019 by [Andreas Prucha (Abexto - Helicon Software Development)](http://www.abexto.com) <andreas.prucha@gmail.com>
